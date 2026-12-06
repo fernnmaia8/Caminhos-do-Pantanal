@@ -1,0 +1,14 @@
+CAMINHOS DO PANTANAL — TURISMO RESPONSÁVEL
+
+COMO ABRIR
+Dê dois cliques em index.html. Fontes e fotografias de reserva carregam pela internet.
+
+SUAS FOTOS ORIGINAIS
+Coloque na pasta assets/ os arquivos paisagem-enviada.png e portal-enviado.png (mesmos nomes).
+Eles têm prioridade; se não estiverem lá, o site usa fotografias do Wikimedia Commons no lugar.
+
+ESTRUTURA
+index.html · css/style.css · js/main.js · assets/
+
+CRÉDITOS
+A lista de fotografias e licenças está em "Fontes e referências", no fim da página.
