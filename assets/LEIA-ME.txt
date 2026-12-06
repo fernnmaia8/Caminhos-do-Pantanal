@@ -1,1 +1,4 @@
-
+Coloque aqui suas fotos originais, com estes nomes:
+  paisagem-enviada.png
+  portal-enviado.png
+Se não estiverem aqui, o site usa fotografias do Wikimedia Commons no lugar.
