@@ -95,22 +95,14 @@ img.off{opacity:0}
 .water small{display:block;margin-top:14px;font-size:.82rem;color:var(--suave)}
 #aguas .two{align-items:start}
 
-/* Cultura e Cavalhada */
+/* Cultura */
 .cult{display:grid;gap:22px}
 .cult div{padding-left:18px;border-left:3px solid var(--ouro)}
 .cult h3{font-size:1.3rem;color:var(--mata);margin-bottom:6px}
 .cult p{color:var(--suave)}
-.cav{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(2,clamp(190px,22vw,250px));gap:14px}
-.cav .ph{aspect-ratio:auto}
-.cav .ph:first-child{grid-row:span 2}
-.chips{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
-.chip{padding:6px 14px;border-radius:999px;font-size:.88rem;font-weight:600;color:#fff}
-.az{background:#2c4f86}
-.vm{background:#a23b2e}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:40px;counter-reset:s}
 .step{padding-top:14px;border-top:2px solid var(--ouro);font-size:.95rem}
 .step b{display:block;margin-bottom:4px;font:700 1.15rem var(--serif)}
-.n .step::before{counter-increment:s;content:counter(s,decimal-leading-zero);display:block;font-weight:600;color:var(--ouro)}
 
 /* Citação, regras, galeria e lightbox */
 .quote{padding:clamp(80px,12vw,150px) 24px;text-align:center;color:#fff;background:linear-gradient(rgba(20,52,42,.82),rgba(20,52,42,.9)),url("https://commons.wikimedia.org/wiki/Special:FilePath/Entardecer_no_pantanal.JPG?width=1600") center/cover,var(--mata)}
